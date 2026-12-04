@@ -99,7 +99,7 @@ The final result is a clean, interactive, two-page report that lets users explor
 ---
 
 ## video
-[![Play Video](https://img.shields.io/badge/▶%20Play-Video-success?style=for-the-badge)]()
+[![Play Video](https://img.shields.io/badge/▶%20Play-Video-success?style=for-the-badge)](https://drive.google.com/file/d/1PRkXTR6dxFdvHITrtDGq1F4K8r_u-JlA/view?usp=sharing)
 
 ---
 
