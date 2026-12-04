@@ -80,8 +80,8 @@ The final result is a clean, interactive, two-page report that lets users explor
 > 📌 Replace the link below with your order details screenshot link.
 
 <p align="center">
-  <img src="PASTE_ORDER_DETAILS_SCREENSHOT_LINK_HERE" alt="Order Details Table Page" width="95%">
-</p>
+ <img width="1672" height="941" alt="Sales Details Dashboard" src="https://github.com/user-attachments/assets/babf46ba-d833-436a-b842-d9aed9daf66c" />
+
 
 <br><br><br><br>
 
