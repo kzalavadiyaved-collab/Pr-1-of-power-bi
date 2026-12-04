@@ -64,11 +64,10 @@ The final result is a clean, interactive, two-page report that lets users explor
 
 ### 🏡 Home Page
 
-> 📌 Replace the link below with your home page screenshot link.
 
 <p align="center">
-  <img src="PASTE_HOME_PAGE_SCREENSHOT_LINK_HERE" alt="Home Page" width="95%">
-</p>
+  <img width="1672" height="941" alt="Superstore Sales   Profit Dashboard (1)" src="https://github.com/user-attachments/assets/d7a4d14c-444c-4b43-a353-7c92e4f2cbc6" />
+
 
 <br><br><br><br>
 
