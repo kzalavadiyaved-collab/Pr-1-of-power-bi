@@ -62,6 +62,18 @@ The final result is a clean, interactive, two-page report that lets users explor
 
 ---
 
+### 🏡 Home Page
+
+> 📌 Replace the link below with your home page screenshot link.
+
+<p align="center">
+  <img src="PASTE_HOME_PAGE_SCREENSHOT_LINK_HERE" alt="Home Page" width="95%">
+</p>
+
+<br><br><br><br>
+
+---
+
 ## 🖼️ Dashboard Preview
 
 ### 🏠 Page 1 — Sales & Profit Dashboard
