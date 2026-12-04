@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # 📊 Superstore Sales & Profit Dashboard
@@ -68,8 +69,7 @@ The final result is a clean, interactive, two-page report that lets users explor
 > 📌 Replace the link below with your dashboard screenshot link.
 
 <p align="center">
-  <img src="PASTE_DASHBOARD_SCREENSHOT_LINK_HERE" alt="Superstore Sales & Profit Dashboard" width="95%">
-</p>
+  <img width="1672" height="941" alt="Modern Superstore Dashboard Analytics" src="https://github.com/user-attachments/assets/f1f0b705-0d8d-45ed-9f0b-2ba2981f4358" />
 
 <br><br><br><br>
 
